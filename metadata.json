@@ -1,0 +1,5 @@
+{
+  "name": "PMA Data Analyst Tool",
+  "description": "A professional data automation tool for factory teams to ingest, map, and process Excel datasets using customizable templates.",
+  "requestFramePermissions": []
+}
